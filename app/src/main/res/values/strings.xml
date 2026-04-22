@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DuoComm</string>
+    <string name="home">Home</string>
+    <string name="practice">Practice</string>
+    <string name="profile">Profile</string>
+    <string name="start_practice">Start Practice</string>
+    <string name="streak">Streak</string>
+    <string name="days">days</string>
+    <string name="xp">XP</string>
+    <string name="level">Level</string>
+    <string name="daily_goal">Daily Goal</string>
+    <string name="speech">Speech</string>
+    <string name="conversation">Conversation</string>
+    <string name="interview">Interview</string>
+    <string name="great_job">Great job!</string>
+    <string name="keep_going">Keep going!</string>
+    <string name="try_again">Try again</string>
+    <string name="continue_text">Continue</string>
+    <string name="check">Check</string>
+    <string name="skip">Skip</string>
+    <string name="widget_streak">%1$d day streak!</string>
+    <string name="widget_practice_now">Practice Now</string>
+    <string name="no_practice_yet">No practice yet today</string>
+    <string name="practice_completed">Practice completed!</string>
+    <string name="welcome_message">Ready to practice?</string>
+    <string name="total_practice">Total Practice</string>
+    <string name="sessions_completed">Sessions Completed</string>
+    <string name="current_streak">Current Streak</string>
+    <string name="best_streak">Best Streak</string>
+</resources>
